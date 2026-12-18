@@ -1,0 +1,178 @@
+*{
+box-sizing: border-box;
+
+}
+body{
+
+background-color:#F4F7FB ;
+}
+.clear-fox{
+    clear: both;
+}
+.container{
+    margin: 20px 0;
+}
+
+#nav{
+background-color: #184779;
+text-align: center;
+margin: auto;
+width: 70%;
+border-radius: 10px;
+padding: 40px;
+}
+#nav h1{
+    color: white;
+
+}
+#nav h2{
+color:#B6D3F1;
+}
+#nav a{
+    color:white ;
+   text-decoration: none;
+    border: 2px white solid;
+border-radius: 10px;
+padding: 10px;
+margin: 40px;
+}
+#about{
+margin: auto;
+width: 70%;
+border-radius: 10px;
+background-color: white;
+padding: 30px;
+}
+#about h2{
+color: #0B3D73;
+border-bottom: #B6D3F1 2px solid;
+padding: 10px;
+}
+
+#about img{
+width: 20%;
+float: left;
+border: #5c7897 5px solid;
+border-radius: 100%;
+}
+#about .img-title span{
+color: #0B65B9;
+}
+#about .img-title{
+width: 80%;
+float: right;
+padding: 20px;
+}
+#about .img-title button{
+padding: 20px;
+margin-top:10px ;
+background-color: #0B65B9;
+border-radius: 10px;
+color: white;
+}
+
+#skill{
+margin: auto;
+width: 70%;
+border-radius: 10px;
+background-color: white;
+padding: 30px;
+
+}
+#skill h2{
+color: #0B3D73;
+border-bottom: #B6D3F1 2px solid;
+}
+#skill .item{
+width: 25%;
+float: left;
+
+padding: 10px;
+}
+#skill .inner{
+padding: 10px;
+border: 2px #B6D3F1 solid;
+border-radius: 10px;
+}
+#skill .item h3{
+    color: #0B65B9;
+}
+#experience{
+margin: auto;
+width: 70%;
+border-radius: 10px;
+background-color: white;
+padding: 30px;
+
+
+
+
+}
+#experience h2{
+color: #0B3D73;
+border-bottom: 2px #B6D3F1 solid;
+
+
+}
+#experience .item{
+border-left:#0B65B9 5px solid ;
+border-radius: 10px;
+background-color: #c8cbce;
+padding: 20px;
+margin: 20px;
+}
+#experience .item h4{
+color: #0B65B9;
+
+}
+#experience .item img{
+width: 10%;
+float: left;
+border:2px #B6D3F1 solid;
+}
+#experience .item .content-item{
+width: 90%;
+float: left;
+
+}
+#experience .item .content-item .inner{
+
+padding-left: 20px;
+}
+
+#contact {
+background-color: #0B3D73;
+margin: auto;
+width: 70%;
+border-radius: 10px;
+padding: 30px; 
+color: white;
+}
+#contact .title{
+margin: 20px;
+border-bottom: 2px #B6D3F1 solid;
+
+}
+#contact p{
+    margin: 30px;
+}
+
+
+#contact a{
+border: #F4F7FB 2px solid;
+border-radius: 5px;
+color: white;
+padding: 10px;
+margin: 10px;
+text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
